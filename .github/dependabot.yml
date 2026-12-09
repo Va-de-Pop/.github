@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # SUP-12: as actions estão fixadas por SHA; o Dependabot propõe as versões novas.
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "chore(ci)"
